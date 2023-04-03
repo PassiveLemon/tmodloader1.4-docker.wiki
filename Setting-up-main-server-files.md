@@ -1,0 +1,1 @@
+Depending on your host, find a suitable place to store your server files. Make sure it is empty, safe, and accessible. For example: On Windows, something like `C:\TerrariaServer\` or a Linux equivalent like `/opt/TerrariaServer/`. Make 2 directories called ModPacks, and Worlds. Makes sure they are spelled exactly. This will be important later. </br>
